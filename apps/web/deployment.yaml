@@ -2,8 +2,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: web
+  namespace: gitops
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: web
@@ -19,4 +20,4 @@ spec:
             - containerPort: 8000
           env:
             - name: NAME
-              value: "Gitops v1"
+              value: "Gitops v2"
