@@ -13,5 +13,9 @@ spec:
     server: https://kubernetes.default.svc
     namespace: gitops
   syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
     syncOptions:
       - CreateNamespace=true
+
