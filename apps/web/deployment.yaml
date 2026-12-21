@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: myapp:2.0
+          image: myapp:9.0
           ports:
             - containerPort: 8000
           env:
